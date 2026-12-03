@@ -1,0 +1,19 @@
+
+--- REPORTE DE STOCK BAJO ---
+Limite de cantidad: 100
+------------------------------
+ID: 2
+Nombre: Funda azul
+Descripcion: funda de goma azul
+Cantidad: 10
+Precio: $5500.0
+Categoria: Accesorios
+------------------------------
+ID: 3
+Nombre: monitor
+Descripcion: monitor led
+Cantidad: 10
+Precio: $15000.0
+Categoria: informatica
+Total de productos encontrados: 2
+==============================
